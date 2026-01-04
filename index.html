@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Year Progress</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="backdrop">
+      <div class="glow one"></div>
+      <div class="glow two"></div>
+      <div class="grain"></div>
+    </div>
+
+    <main class="frame">
+      <header class="top">
+        <div class="badge">Year Progress</div>
+        <div class="meta" id="yearMeta">Loading...</div>
+      </header>
+
+      <section class="hero">
+        <div class="ring" id="ring" style="--p: 0;">
+          <div class="sheen"></div>
+          <div class="orb" id="orb"><span class="orb-dot"></span></div>
+        </div>
+        <div class="readout">
+          <div class="percent" id="percent">0.000000%</div>
+          <div class="sub" id="sub">Calculating...</div>
+          <div class="chips">
+            <span class="chip" id="quarter">Q1</span>
+            <span class="chip" id="season">Season</span>
+            <span class="chip" id="month">Month</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="timeline" aria-label="Year timeline">
+        <div class="timeline-bar" id="timeline">
+          <span class="marker" id="timelineMarker"></span>
+          <div class="month" data-month="0"><span>Jan</span></div>
+          <div class="month" data-month="1"><span>Feb</span></div>
+          <div class="month" data-month="2"><span>Mar</span></div>
+          <div class="month" data-month="3"><span>Apr</span></div>
+          <div class="month" data-month="4"><span>May</span></div>
+          <div class="month" data-month="5"><span>Jun</span></div>
+          <div class="month" data-month="6"><span>Jul</span></div>
+          <div class="month" data-month="7"><span>Aug</span></div>
+          <div class="month" data-month="8"><span>Sep</span></div>
+          <div class="month" data-month="9"><span>Oct</span></div>
+          <div class="month" data-month="10"><span>Nov</span></div>
+          <div class="month" data-month="11"><span>Dec</span></div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <div class="tile">
+          <div class="label">Elapsed</div>
+          <div class="value" id="elapsed">-</div>
+        </div>
+        <div class="tile">
+          <div class="label">Remaining</div>
+          <div class="value" id="remaining">-</div>
+        </div>
+        <div class="tile">
+          <div class="label">Day Count</div>
+          <div class="value" id="dayCount">-</div>
+        </div>
+        <div class="tile">
+          <div class="label">Precision</div>
+          <div class="value" id="precision">-</div>
+        </div>
+        <div class="tile">
+          <div class="label">Current Time</div>
+          <div class="value" id="nowTime">-</div>
+        </div>
+      </section>
+
+      <footer class="foot">
+        Real-time local clock. Updates every 100ms.
+      </footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
